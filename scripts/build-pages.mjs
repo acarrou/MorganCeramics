@@ -54,7 +54,9 @@ const [result] = await Promise.all([
     loader: { ".css": "empty" },
   }),
   cp("public/images", join(dist, "images"), { recursive: true }),
-  cp("public/favicon.svg", join(dist, "favicon.svg")),
+  ...["favicon.svg", "favicon.ico", "favicon-32.png", "apple-touch-icon.png"].map(
+    (file) => cp(join("public", file), join(dist, file)),
+  ),
   ...["dm-sans", "newsreader"].map((font) =>
     cp(
       "public/fonts/" + font + "-LICENSE.txt",
@@ -85,7 +87,10 @@ for (const { path, title, markup } of pages) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Morgan Ceramics — ${label}</title>
 <meta name="description" content="Explore Morgan’s handmade pottery, from colorful mugs and bowls to sculptural vases.">
-<link rel="icon" href="${base}/favicon.svg">
+<link rel="icon" href="${base}/favicon.ico?v=11" sizes="16x16 32x32 48x48">
+<link rel="icon" href="${base}/favicon-32.png?v=11" sizes="32x32" type="image/png">
+<link rel="icon" href="${base}/favicon.svg?v=11" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="${base}/apple-touch-icon.png?v=11" sizes="180x180">
 <link rel="stylesheet" href="${bundle(".css")}">
 <script type="module" src="${bundle(".js")}"></script>
 </head>

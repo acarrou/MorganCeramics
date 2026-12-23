@@ -26,15 +26,15 @@
 }
 .pot-friend {
   position: absolute;
-  width: 11.83%;
-  left: 47%;
-  top: 17.65%;
+  width: 11.27%;
+  left: 47.55%;
+  top: 29.05%;
   aspect-ratio: 160/154;
 }
 .pot-friend button {
   pointer-events: auto;
   position: absolute;
-  inset: 12% -3% -138% -20%;
+  inset: 12% -25% -112% -25%;
   border-radius: 45%;
 }
 @media (min-width: 701px) {
@@ -57,9 +57,9 @@
     transform: translateX(-50%);
   }
   .pot-friend {
-    width: 23.32%;
-    left: 15.7%;
-    top: 55.8%;
+    width: 21.39%;
+    left: 16.85%;
+    top: 61.2%;
   }
 }
 .shelf-friend {

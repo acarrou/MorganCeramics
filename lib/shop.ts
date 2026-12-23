@@ -80,8 +80,8 @@ export const initialProfile: Profile = {
   bugsPhoto: "/images/bugs.webp",
   bugsNote:
     "I wear clay. Bugs wears pearls. Only one of us dressed up on purpose.",
-  cover: "/images/pottery/cover-lagoon.webp",
-  mobile: "/images/pottery/phone-lagoon.webp",
+  cover: "/images/pottery/cover-window.webp",
+  mobile: "/images/pottery/phone-window.webp",
   samples: true,
   manager: "",
 };

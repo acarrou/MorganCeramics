@@ -1,0 +1,163 @@
+/* The rear rim, staggered paw landings and their contact shadows are
+   rendered together. Keep the full frame visible below the rim. */
+.bugs-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  user-select: none;
+}
+/* Same centering, scale, and crop as the original 1961×802 cover.
+   Custom photographs have no known rim location. */
+.cover-visit {
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  pointer-events: none;
+  z-index: 1;
+}
+.pot-frame {
+  width: max(100cqw, 244.5137cqh);
+  aspect-ratio: 1961/802;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.pot-friend {
+  position: absolute;
+  width: 11.83%;
+  left: 47%;
+  top: 17.65%;
+  aspect-ratio: 160/154;
+}
+.pot-friend button {
+  pointer-events: auto;
+  position: absolute;
+  inset: 12% -3% -138% -20%;
+  border-radius: 45%;
+}
+@media (min-width: 701px) {
+  .cover.own-cover .cover-visit {
+    display: none;
+  }
+  .cover:not(.own-cover) picture img {
+    object-position: 50% 50%;
+  }
+}
+@media (max-width: 700px) {
+  .cover.own-mobile .cover-visit {
+    display: none;
+  }
+  .pot-frame {
+    width: 100%;
+    aspect-ratio: 1024/1536;
+    top: auto;
+    bottom: 0;
+    transform: translateX(-50%);
+  }
+  .pot-friend {
+    width: 23.32%;
+    left: 15.7%;
+    top: 55.8%;
+  }
+}
+.shelf-friend {
+  width: clamp(58px, 5.75vw, 85px);
+  position: absolute;
+  top: 0;
+  left: 16%;
+  transform: translateY(-86%);
+  pointer-events: none;
+  z-index: 1;
+  aspect-ratio: 160/154;
+}
+.shop .filter-bar {
+  margin-bottom: clamp(62px, 6.15vw, 92px);
+}
+.snapshot-print {
+  display: block;
+  position: relative;
+  /* His paws hang just over the white edge of the print. */
+  overflow: visible;
+}
+.bugs-postcard {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 38%, #ffebcc, #ebc390);
+  animation: postcard 5s both;
+}
+@keyframes postcard {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  9%,
+  90% {
+    opacity: 1;
+  }
+}
+.bugs-heart {
+  position: absolute;
+  width: 19%;
+  height: auto;
+  color: #c3472f;
+  top: 7%;
+  right: -10%;
+  animation: happy 2.45s both;
+}
+.bugs-postcard .bugs-heart {
+  right: 39%;
+  top: 13%;
+  width: 22%;
+}
+@keyframes happy {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) rotate(-12deg);
+  }
+  18%,
+  52% {
+    opacity: 1;
+    transform: scale(1) rotate(8deg);
+  }
+  64% {
+    transform: scale(1.24) rotate(-4deg);
+  }
+  75% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-55%) scale(0.8);
+  }
+}
+.snapshot-print .bugs-art {
+  position: absolute;
+  bottom: -10%;
+  width: 94%;
+  height: auto;
+  left: 3%;
+}
+.say-hi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.36em;
+  padding-top: max(0.5em, 9%);
+  font: italic 550 clamp(1.02rem, 1.4vw, 1.45rem)/1.1 var(--display);
+  letter-spacing: -0.03em;
+  color: var(--lagoon);
+}
+.say-hi svg {
+  margin-top: -0.08em;
+  color: var(--clay);
+}
+.bugs-response {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

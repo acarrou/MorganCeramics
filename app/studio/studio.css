@@ -1,0 +1,338 @@
+.studio {
+  max-width: 950px;
+  min-height: 75vh;
+}
+.studio h1 {
+  margin-top: 1.4rem;
+}
+.studio h2 {
+  font-size: clamp(1.8rem, 3.3vw, 2.7rem);
+}
+.studio .primary,
+.studio .secondary {
+  padding-inline: 21px;
+  gap: 0.4rem;
+  min-height: 47px;
+  padding-block: 12px;
+}
+.studio .tabs,
+.studio-actions,
+.photo-options,
+.contact,
+.notice,
+.order-label {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.studio .tabs {
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 2.8rem;
+}
+.studio .tabs button {
+  padding: 0 0 0.7rem;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  color: var(--sub);
+}
+.studio .tabs button[aria-pressed="true"] {
+  border-color: var(--clay);
+  color: var(--clay);
+}
+.studio .tip {
+  padding: 1.25rem;
+  background: #dfede7;
+  margin: 1.35rem 0 1rem;
+  border-radius: 5px;
+}
+.studio .start {
+  padding-block: 3rem;
+  min-height: 32vh;
+}
+.studio .start p {
+  max-width: 395px;
+}
+.studio .editor,
+.studio .request {
+  max-width: 750px;
+  margin-inline: auto;
+}
+.studio .editor {
+  gap: 1.5rem;
+}
+.studio .editor .section-top {
+  margin: 0;
+}
+.studio .studio-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.6fr;
+  gap: 1.2rem;
+}
+.studio-row label {
+  min-width: 0;
+}
+.studio .photo-field {
+  display: grid;
+  gap: 12px;
+}
+.studio .field-title {
+  font-weight: 525;
+}
+.studio .photo-options > div,
+.studio .add-photo {
+  width: 130px;
+  aspect-ratio: 1;
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+}
+.studio .add-photo {
+  cursor: pointer;
+  border: 1px dashed var(--lagoon);
+  background: #eaf2eb;
+  justify-items: center;
+  align-content: center;
+  color: var(--lagoon);
+}
+.studio .add-photo:hover {
+  background: #d7e7df;
+}
+.studio .add-photo:focus-within {
+  outline: 2px solid var(--clay);
+}
+.add-photo input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.photo-options img {
+  width: 100%;
+  height: 100%;
+}
+.photo-options button,
+.photo-options span {
+  position: absolute;
+  bottom: 5px;
+  font-size: 0.82rem;
+  padding: 4px 8px;
+  background: var(--paper);
+  border-radius: 3px;
+  left: 5px;
+}
+.photo-options button:first-of-type {
+  top: 5px;
+  bottom: auto;
+  right: 5px;
+  left: auto;
+  padding: 4px;
+  border-radius: 50%;
+}
+.studio-actions .underlined {
+  align-self: center;
+}
+.studio-actions p {
+  width: 100%;
+}
+.danger {
+  color: #9b3928;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.studio .toggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.studio .toggle input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--lagoon);
+  flex: none;
+}
+.notice,
+.studio [role="alert"] {
+  font-weight: 600;
+  margin-block: 1rem;
+}
+.notice {
+  color: var(--lagoon);
+  gap: 8px;
+}
+.studio .request {
+  padding-block: 2rem;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.request .order-label {
+  justify-content: space-between;
+  color: var(--sub);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+.request .order-label strong {
+  color: var(--clay);
+}
+.request .contact {
+  gap: 10px;
+  margin-block: 8px;
+  color: var(--lagoon);
+  text-decoration: underline;
+  display: inline-flex;
+}
+.request .lines {
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 0.4rem;
+  padding-top: 1rem;
+  margin-block: 1rem 1.5rem;
+}
+.request .subtotal span {
+  flex: none;
+}
+@media (max-width: 650px) {
+  .studio .tabs {
+    gap: 0.95rem;
+    margin-bottom: 2rem;
+  }
+  .studio .tabs button {
+    font-size: 0.92rem;
+  }
+  .studio .studio-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .studio-row label:last-child {
+    grid-column: span 2;
+  }
+  .studio .primary,
+  .studio .secondary {
+    font-size: 0.92rem;
+    padding-inline: 15px;
+  }
+  .studio .mini img {
+    width: 68px;
+  }
+  .studio .mini p {
+    font-size: 0.88rem;
+  }
+  .studio .photo-options > div,
+  .studio .add-photo {
+    width: 119px;
+  }
+}
+.studio .covers {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.studio .covers .photo-options > div {
+  width: 175px;
+  aspect-ratio: 2.4/1;
+}
+.studio .covers .photo-options {
+  align-items: start;
+}
+.studio .covers .photo-field:last-child .photo-options > div {
+  width: 87px;
+  aspect-ratio: 2/3;
+}
+.studio .covers .add-photo {
+  aspect-ratio: auto;
+  min-height: 72px;
+  min-width: 115px;
+}
+.studio .payment-field {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+}
+.payment-field .underlined {
+  justify-self: start;
+  font-size: 0.92rem;
+}
+.payment-field p {
+  font-size: 0.95rem;
+}
+.payment-field label,
+.payment-field input {
+  min-width: 0;
+}
+.payment-setup .tip {
+  margin: 0;
+}
+.payment-setup ol {
+  margin: 0;
+  padding-left: 1.35em;
+  display: grid;
+  gap: 0.8rem;
+}
+.payment-setup li::marker {
+  color: var(--clay);
+  font-weight: 600;
+}
+.payment-setup h3 {
+  margin-top: 0.5rem;
+}
+.studio .example-tools {
+  display: flex;
+  align-items: baseline;
+  gap: 10px 22px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: -0.95rem;
+}
+.example-tools .underlined,
+.piece-actions .underlined {
+  font-size: 0.9rem;
+  padding-bottom: 2px;
+}
+.editor textarea::placeholder,
+.editor input::placeholder {
+  color: #536663;
+  opacity: 1;
+}
+.studio .piece-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.35rem;
+  flex-wrap: wrap;
+}
+.studio .piece-actions .underlined {
+  align-self: center;
+}
+.saved-piece {
+  flex-wrap: wrap;
+}
+.saved-piece .underlined {
+  margin-left: auto;
+  align-self: center;
+  padding-bottom: 1px;
+}
+@media (max-width: 600px) {
+  .studio .piece-actions {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .studio .piece-actions .secondary {
+    width: 100%;
+    min-height: 34px;
+    padding: 0.48rem;
+  }
+  .studio .mini {
+    gap: 12px;
+  }
+  .studio .mini div:nth-child(2) {
+    min-width: 0;
+  }
+  .saved-piece .underlined {
+    margin-left: 0;
+  }
+}

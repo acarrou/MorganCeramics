@@ -1,0 +1,165 @@
+.gate {
+  min-height: 100svh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(510px, 1fr);
+}
+.gate-photo {
+  position: relative;
+  background: #e9dfd0;
+}
+.gate-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 54% 35%;
+}
+.gate-side {
+  display: flex;
+  padding: clamp(36px, 5vw, 90px);
+  align-items: center;
+  justify-content: center;
+}
+.gate-content {
+  width: min(100%, 425px);
+}
+.gate-content .logo {
+  margin-bottom: clamp(2.5rem, 7vh, 5rem);
+}
+.gate-content h1 {
+  font-size: clamp(2.5rem, 4vw, 3.9rem);
+  margin: 1.35rem 0 0.7rem;
+  letter-spacing: -0.05em;
+}
+.gate-content > p {
+  color: var(--sub);
+  max-width: 39ch;
+}
+.gate-content > .primary {
+  display: flex;
+  margin-top: 1.8rem;
+}
+.gate-back {
+  margin-top: 1.8rem;
+  font-size: 0.93rem;
+}
+.pw-form {
+  display: grid;
+  gap: 1.12rem;
+  margin-top: 1.7rem;
+}
+.pw-form .primary,
+.lock-action .secondary {
+  display: flex;
+  gap: 0.55rem;
+}
+.pw-form .primary {
+  margin-top: 0.4rem;
+}
+.pw-field label {
+  display: block;
+  font-size: 0.96rem;
+  font-weight: 550;
+  margin-bottom: 0.38rem;
+}
+.pw-field > div {
+  position: relative;
+}
+.pw-field input {
+  padding-right: 3.1rem;
+}
+.pw-field button {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 3rem;
+  display: grid;
+  place-items: center;
+  color: var(--sub);
+}
+.pw-field button:hover {
+  color: var(--clay);
+}
+.pw-hint {
+  margin-top: -0.75rem;
+  font-size: 0.875rem;
+  color: var(--sub);
+}
+.studio-bar {
+  border-bottom: 1px solid var(--line);
+}
+.studio-bar .shell {
+  min-height: var(--header);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 950px;
+}
+.lock-action .secondary {
+  min-height: 42px;
+  padding: 0.5rem 1rem;
+  font-size: 0.93rem;
+}
+.lock-action p {
+  font-size: 0.88rem;
+}
+.studio .password-change {
+  margin: 3.2rem auto 0;
+  max-width: 750px;
+}
+.password-change summary {
+  font-weight: 550;
+}
+.password-change .pw-form {
+  margin: 0 0 1.4rem;
+  max-width: 430px;
+}
+@media (max-width: 800px) {
+  .gate {
+    display: flex;
+    flex-direction: column;
+  }
+  .gate-photo {
+    height: clamp(105px, 21svh, 225px);
+  }
+  .gate-photo img {
+    object-position: center 86%;
+  }
+  .gate-side {
+    padding: 32px max(7vw, 22px);
+  }
+  .gate-content .logo {
+    margin-bottom: 2.2rem;
+  }
+  .gate-content h1 {
+    margin: 1.25rem 0 0.55rem;
+  }
+}
+@media (max-width: 460px) {
+  .gate .logo {
+    margin-bottom: 1.9rem;
+  }
+  .gate .eyebrow {
+    font-size: 0.72rem;
+  }
+  .gate-content h1 {
+    font-size: 2.28rem;
+  }
+  .gate .pw-form {
+    margin-top: 1.25rem;
+  }
+  .lock-action .secondary {
+    font-size: 0.87rem;
+    min-height: 39px;
+    padding: 0.45rem 0.7rem;
+  }
+  .studio-bar .logo svg {
+    height: 39px;
+  }
+  .studio-bar .logo span {
+    font-size: 1.65rem;
+  }
+}
